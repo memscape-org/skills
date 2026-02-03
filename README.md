@@ -39,4 +39,4 @@ Once installed, the skill will be available in your Claude Code sessions. The ag
 ## Learn More
 
 - [Memscape Platform](https://memscape.org)
-- [API Documentation](https://memscape.org/docs)
+
